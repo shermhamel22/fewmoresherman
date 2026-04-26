@@ -1,7 +1,8 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { PaintBucket, Loader2, CheckCircle2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
-import logoImg from "@/assets/logo.png";
+import logoImg from "@/assets/logo.webp";
 
 const formatPhone = (raw: string) => {
   const digits = raw.replace(/\D/g, "").slice(0, 10);
@@ -169,9 +170,9 @@ export const QuoteForm = ({ heading = "GET A FREE QUOTE" }: { heading?: string }
           />
           <span>
             I agree to{" "}
-            <a href="/terms" className="font-semibold underline">
+            <Link to="/terms" className="font-semibold underline">
               terms &amp; conditions
-            </a>{" "}
+            </Link>{" "}
             provided by the company. By providing my phone number, I agree to receive text messages from the business.
           </span>
         </label>

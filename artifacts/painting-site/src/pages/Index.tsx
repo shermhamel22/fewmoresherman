@@ -19,8 +19,8 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Elite Painting Solutions | Professional Interior & Exterior Painters — Free Quotes"
-        description="Elite Painting Solutions delivers flawless interior, exterior, cabinet, and commercial painting. Fully licensed & insured. 30+ years experience. Get your free estimate today."
+        title="Elite Painting Solutions | Vero Beach FL Painters"
+        description="Vero Beach FL painters for interior, exterior, cabinet & commercial work. Licensed, insured, 30+ years. Free same-day estimate — call today."
         canonicalPath="/"
         jsonLd={[localBusinessJsonLd(), faqJsonLd(faqs)]}
       />

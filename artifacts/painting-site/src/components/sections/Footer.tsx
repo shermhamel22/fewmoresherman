@@ -27,7 +27,7 @@ export const Footer = () => {
           {/* Left: brand + hours */}
           <div>
             <Logo variant="light" />
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/60">
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/75">
               {site.name} — your trusted local painting professionals. Quality finishes,
               fair prices, and decades of expertise behind every project.
             </p>
@@ -57,22 +57,24 @@ export const Footer = () => {
             <h3 className="heading-display mt-3 text-3xl text-white sm:text-4xl lg:text-5xl">
               GET A FREE QUOTE TODAY
             </h3>
-            <p className="mt-4 text-sm leading-relaxed text-white/60">
+            <p className="mt-4 text-sm leading-relaxed text-white/75">
               No pressure, no hidden fees. Just a clear, honest estimate from a team
               that takes pride in every project.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <Link
                 to="/contact"
+                aria-label="Go to contact page to request a free painting quote"
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 font-display text-sm font-black tracking-wide text-primary-foreground shadow-glow transition-smooth hover:scale-[1.02]"
               >
-                GET FREE QUOTE <ArrowRight className="h-4 w-4" />
+                GET FREE QUOTE <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <a
                 href={site.phoneHref}
+                aria-label={`Call Elite Painting Solutions at ${site.phone}`}
                 className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/20 px-6 py-3.5 font-display text-sm font-black tracking-wide text-white transition-smooth hover:border-primary hover:text-primary"
               >
-                <Phone className="h-4 w-4" /> {site.phone}
+                <Phone className="h-4 w-4" aria-hidden="true" /> {site.phone}
               </a>
             </div>
           </div>
@@ -157,9 +159,9 @@ export const Footer = () => {
 
       {/* Bottom bar */}
       <div className="container-tight flex flex-col items-center justify-between gap-4 py-6 sm:flex-row">
-        <p className="text-xs text-white/50">© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+        <p className="text-xs text-white/75">© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
 
-        <div className="flex items-center gap-5 text-xs text-white/50">
+        <div className="flex items-center gap-5 text-xs text-white/75">
           <Link to="/terms" className="hover:text-primary transition-smooth">Terms &amp; Conditions</Link>
           <Link to="/privacy" className="hover:text-primary transition-smooth">Privacy Policy</Link>
         </div>
@@ -172,7 +174,7 @@ export const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Elite Painting Solutions on Google"
-            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/50 transition-all duration-200 hover:border-[#4285F4]/60 hover:bg-[#4285F4]/15 hover:text-[#4285F4]"
+            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/70 transition-all duration-200 hover:border-[#4285F4]/60 hover:bg-[#4285F4]/15 hover:text-[#4285F4]"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
               <path d="M21.35 11.1h-9.17v2.97h5.27c-.23 1.4-1.6 4.1-5.27 4.1-3.17 0-5.76-2.62-5.76-5.85s2.59-5.85 5.76-5.85c1.81 0 3.02.77 3.71 1.43l2.53-2.44C16.84 3.74 14.7 2.8 12.18 2.8 6.96 2.8 2.78 6.98 2.78 12.2s4.18 9.4 9.4 9.4c5.43 0 9.02-3.81 9.02-9.18 0-.62-.07-1.09-.15-1.32z"/>
@@ -185,7 +187,7 @@ export const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Elite Painting Solutions on Facebook"
-            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/50 transition-all duration-200 hover:border-[#1877F2]/60 hover:bg-[#1877F2]/15 hover:text-[#1877F2]"
+            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/70 transition-all duration-200 hover:border-[#1877F2]/60 hover:bg-[#1877F2]/15 hover:text-[#1877F2]"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
               <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
@@ -198,7 +200,7 @@ export const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Elite Painting Solutions on Yelp"
-            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/50 transition-all duration-200 hover:border-[#D32323]/60 hover:bg-[#D32323]/15 hover:text-[#D32323]"
+            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/70 transition-all duration-200 hover:border-[#D32323]/60 hover:bg-[#D32323]/15 hover:text-[#D32323]"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
               <path d="M20.16 12.594l-4.995 1.433c-.96.275-1.766-.8-1.216-1.649l2.795-4.342c.547-.85 1.8-.653 2.073.32l1.283 4.648c.194.703-.29 1.39-.94 1.59zM11.364 15.77l-4.64 1.4c-.37.11-.74-.18-.72-.56.03-.36.3-.66.66-.71l4.81-.75c.72-.11 1.15.77.71 1.32l-.82.3zM12 1.5C6.201 1.5 1.5 6.201 1.5 12S6.201 22.5 12 22.5 22.5 17.799 22.5 12 17.799 1.5 12 1.5zm.78 13.53v3.24c0 .74-.84 1.17-1.44.73l-5.4-3.96c-.56-.41-.47-1.27.16-1.56l5.4-2.52c.66-.31 1.44.16 1.44.87v3.2z"/>
@@ -211,7 +213,7 @@ export const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Elite Painting Solutions on Nextdoor"
-            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/50 transition-all duration-200 hover:border-[#00B246]/60 hover:bg-[#00B246]/15 hover:text-[#00B246]"
+            className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-white/70 transition-all duration-200 hover:border-[#00B246]/60 hover:bg-[#00B246]/15 hover:text-[#00B246]"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
               <path d="M12 2L2 7l1.5 1.5L12 4.5l8.5 4 1.5-1.5L12 2zm0 3.5L5 9v11h4v-6h6v6h4V9l-7-3.5zm-1 8.5h2v4h-2v-4z"/>

@@ -2,12 +2,12 @@ import { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight, Home } from "lucide-react";
 
-import painterBg from "@assets/stock_images/hero_painter_bg.jpg";
-import blogBg from "@assets/stock_images/hero_blog_bg.jpg";
-import contactBg from "@assets/stock_images/hero_contact_bg.jpg";
-import galleryBg from "@assets/stock_images/hero_gallery_bg.jpg";
-import areaBg from "@assets/stock_images/hero_area_bg.jpg";
-import reviewsBg from "@assets/stock_images/hero_reviews_bg.jpg";
+import painterBg from "@assets/stock_images/hero_painter_bg.webp";
+import blogBg from "@assets/stock_images/hero_blog_bg.webp";
+import contactBg from "@assets/stock_images/hero_contact_bg.webp";
+import galleryBg from "@assets/stock_images/hero_gallery_bg.webp";
+import areaBg from "@assets/stock_images/hero_area_bg.webp";
+import reviewsBg from "@assets/stock_images/hero_reviews_bg.webp";
 
 const bgMap: Record<string, string> = {
   service: painterBg,

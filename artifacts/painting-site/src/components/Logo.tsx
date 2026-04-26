@@ -1,9 +1,10 @@
-import logoImg from "@/assets/logo.png";
+import { Link } from "react-router-dom";
+import logoImg from "@/assets/logo.webp";
 import { site } from "@/data/site";
 
 export const Logo = ({ className = "", variant = "auto" }: { className?: string; variant?: "auto" | "light" | "dark" }) => {
   return (
-    <a href="/" className={`group flex items-center ${className}`} aria-label={`${site.name} home`}>
+    <Link to="/" className={`group flex items-center ${className}`} aria-label={`${site.name} home`}>
       <img
         src={logoImg}
         alt={`${site.name} logo`}
@@ -11,7 +12,8 @@ export const Logo = ({ className = "", variant = "auto" }: { className?: string;
         width={160}
         height={80}
         loading="eager"
+        decoding="async"
       />
-    </a>
+    </Link>
   );
 };

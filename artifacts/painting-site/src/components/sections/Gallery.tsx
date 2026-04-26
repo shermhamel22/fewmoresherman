@@ -2,16 +2,16 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const photos = [
-  { src: "/gallery/how-about-that.jpg", alt: "Bright, fresh interior repaint with crisp white walls" },
-  { src: "/gallery/definite-improvement.jpg", alt: "A definite improvement — professional interior finish" },
-  { src: "/gallery/looks-amazing.jpg", alt: "Looks amazing — Elite Painting Solutions craftsmanship" },
-  { src: "/gallery/all-done.jpg", alt: "All done — finished room with a flawless wall finish" },
-  { src: "/gallery/finished.jpg", alt: "Finished room — clean lines and crisp finish" },
-  { src: "/gallery/bad-boy-new-look.jpg", alt: "Bold blue accent wall — brand new look" },
-  { src: "/gallery/very-nice.jpg", alt: "Very nice finish on entryway and trim" },
-  { src: "/gallery/on-the-edge.jpg", alt: "Detail work on a freshly painted porch railing" },
-  { src: "/gallery/ready-to-spray.jpg", alt: "Prepped and masked, ready to spray for a flawless finish" },
-  { src: "/gallery/brand-new.jpg", alt: "Brand new look on a refinished bathtub" },
+  { src: "/gallery/how-about-that.webp", alt: "Bright, fresh interior repaint with crisp white walls" },
+  { src: "/gallery/definite-improvement.webp", alt: "A definite improvement — professional interior finish" },
+  { src: "/gallery/looks-amazing.webp", alt: "Looks amazing — Elite Painting Solutions craftsmanship" },
+  { src: "/gallery/all-done.webp", alt: "All done — finished room with a flawless wall finish" },
+  { src: "/gallery/finished.webp", alt: "Finished room — clean lines and crisp finish" },
+  { src: "/gallery/bad-boy-new-look.webp", alt: "Bold blue accent wall — brand new look" },
+  { src: "/gallery/very-nice.webp", alt: "Very nice finish on entryway and trim" },
+  { src: "/gallery/on-the-edge.webp", alt: "Detail work on a freshly painted porch railing" },
+  { src: "/gallery/ready-to-spray.webp", alt: "Prepped and masked, ready to spray for a flawless finish" },
+  { src: "/gallery/brand-new.webp", alt: "Brand new look on a refinished bathtub" },
 ];
 
 export const Gallery = () => {

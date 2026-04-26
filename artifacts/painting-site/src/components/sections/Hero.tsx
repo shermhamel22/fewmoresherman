@@ -5,12 +5,20 @@ export const Hero = () => {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-secondary pt-20">
       <div className="absolute inset-0 -z-10">
-        <img
-          src="/gallery/storefront.jpg"
-          alt="Beautifully painted home exterior — Elite Painting Solutions, Vero Beach Florida"
-          className="h-full w-full object-cover object-center"
-          style={{ filter: "saturate(1.3) contrast(1.1) brightness(1.05)" }}
-        />
+        <picture>
+          <source media="(max-width: 768px)" srcSet="/gallery/storefront-mobile.webp" type="image/webp" />
+          <source srcSet="/gallery/storefront.webp" type="image/webp" />
+          <img
+            src="/gallery/storefront.webp"
+            alt="Beautifully painted home exterior — Elite Painting Solutions, Vero Beach Florida"
+            width={1920}
+            height={1080}
+            fetchPriority="high"
+            decoding="async"
+            className="h-full w-full object-cover object-center"
+            style={{ filter: "saturate(1.3) contrast(1.1) brightness(1.05)" }}
+          />
+        </picture>
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/40" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
       </div>
@@ -30,12 +38,14 @@ export const Hero = () => {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a
               href="#quote"
+              aria-label="Scroll to the quick quote form on this page"
               className="inline-flex items-center justify-center rounded-md bg-primary px-7 py-3.5 font-display font-black tracking-wide text-primary-foreground shadow-glow transition-smooth hover:scale-105"
             >
               GET A FREE QUOTE
             </a>
             <a
               href={site.phoneHref}
+              aria-label={`Call Elite Painting Solutions at ${site.phone}`}
               className="inline-flex items-center justify-center rounded-md border-2 border-white px-7 py-3.5 font-display font-black tracking-wide text-white transition-smooth hover:bg-white hover:text-secondary"
             >
               Call {site.phone}

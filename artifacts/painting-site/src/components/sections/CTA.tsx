@@ -25,12 +25,14 @@ export const CTA = () => {
         <div className="mx-auto mt-9 flex max-w-md flex-col justify-center gap-3 sm:max-w-none sm:flex-row sm:flex-wrap sm:gap-4">
           <Link
             to="/contact"
+            aria-label="Visit the contact page to request a free painting estimate"
             className="inline-flex items-center justify-center rounded-md bg-[#111] px-8 py-4 font-display font-black tracking-wide text-white shadow-elegant transition-smooth hover:scale-105"
           >
             GET A FREE QUOTE
           </Link>
           <a
             href={site.phoneHref}
+            aria-label={`Call Elite Painting Solutions at ${site.phone} for a quote`}
             className="inline-flex items-center justify-center rounded-md border-2 border-white bg-transparent px-8 py-4 font-display font-black tracking-wide text-white transition-smooth hover:bg-white hover:text-primary"
           >
             Call {site.phone}

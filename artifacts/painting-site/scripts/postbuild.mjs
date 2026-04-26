@@ -16,7 +16,7 @@ const DIST = resolve(ROOT, "dist/public");
 const SITE_URL = (process.env.VITE_SITE_URL || "https://elitepaintingsolutions.com").replace(/\/$/, "");
 const SITE_NAME = "Elite Painting Solutions";
 const DEFAULT_DESCRIPTION =
-  "Elite Painting Solutions delivers flawless interior, exterior, cabinet, and commercial painting. Fully licensed and insured with 30+ years of experience. Get a free same-day quote.";
+  "Vero Beach FL painters for interior, exterior, cabinet & commercial work. Licensed, insured, 30+ years. Free same-day estimate — call today.";
 const OG_IMAGE = `${SITE_URL}/opengraph.jpg`;
 
 const services = [
@@ -299,7 +299,7 @@ const main = async () => {
   // Home: rewrite the root index.html with FAQ JSON-LD baked in
   routes.push({
     path: "/",
-    title: "Elite Painting Solutions | Top-Rated Local Painters — Free Quotes",
+    title: "Elite Painting Solutions | Vero Beach FL Painters",
     description: DEFAULT_DESCRIPTION,
     kind: "home",
   });
