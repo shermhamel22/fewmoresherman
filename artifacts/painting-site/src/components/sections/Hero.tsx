@@ -73,7 +73,7 @@ export const Hero = () => {
             </div>
             <div className="flex flex-col">
               <div className="flex items-center gap-1.5">
-                <div className="flex" aria-label="4.9 out of 5 stars">
+                <div className="flex" role="img" aria-label="4.9 out of 5 stars">
                   {[0, 1, 2, 3, 4].map((i) => (
                     <svg key={i} viewBox="0 0 20 20" className="h-4 w-4 fill-yellow-400" aria-hidden="true">
                       <path d="M10 1.5l2.59 5.25 5.79.84-4.19 4.08.99 5.76L10 14.77l-5.18 2.66.99-5.76L1.62 7.59l5.79-.84L10 1.5z" />

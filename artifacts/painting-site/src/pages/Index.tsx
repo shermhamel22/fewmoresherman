@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
@@ -10,10 +11,13 @@ import { FAQ } from "@/components/sections/FAQ";
 import { Areas } from "@/components/sections/Areas";
 import { CTA } from "@/components/sections/CTA";
 import { Footer } from "@/components/sections/Footer";
-import { ChatBubble } from "@/components/ChatBubble";
 import { SEO } from "@/components/SEO";
 import { site, faqs } from "@/data/site";
 import { localBusinessJsonLd, faqJsonLd } from "@/lib/seo";
+
+const ChatBubble = lazy(() =>
+  import("@/components/ChatBubble").then((m) => ({ default: m.ChatBubble }))
+);
 
 const Index = () => {
   return (
@@ -38,7 +42,9 @@ const Index = () => {
         <CTA />
       </main>
       <Footer />
-      <ChatBubble />
+      <Suspense fallback={null}>
+        <ChatBubble />
+      </Suspense>
     </div>
   );
 };

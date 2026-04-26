@@ -43,10 +43,11 @@ export const Services = () => {
                 </p>
                 <Link
                   to={s.href}
+                  aria-label={`Learn more about ${s.title}`}
                   className="mt-4 inline-flex items-center gap-1.5 font-display text-sm font-black tracking-wide text-primary transition-smooth hover:gap-2.5"
                 >
                   Learn More
-                  <ArrowRight className="h-4 w-4" />
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
             </div>
